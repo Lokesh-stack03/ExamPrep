@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Upload PDF — ExamPath</title>
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+<main class="wrap uploadpage">
+<div class="section-head"><div><h2>Upload a current affairs PDF</h2><p>Name the file with an SSC_ or RRB_ prefix, for example SSC_December_2026.pdf. Maximum 19 MB.</p></div></div>
+<div id="message" role="status" hidden></div>
+<form id="uploadform">
+<label>Admin key<input class="topicsearch" type="password" id="key" autocomplete="off" required></label>
+<label>PDF file<input class="topicsearch" type="file" id="file" accept=".pdf,application/pdf" required></label>
+<button class="primary">Upload PDF</button>
+</form>
+<h3 class="subhead">Uploaded PDFs</h3>
+<div id="uploaded"></div>
+<p class="cutoffnote">Deleting also needs the admin key. <a href="/#current-affairs">View the public page</a></p>
+</main>
+<script src="/js/admin.js"></script>
+</body></html>
