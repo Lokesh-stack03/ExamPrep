@@ -36,3 +36,7 @@ html,body{max-width:100%;overflow-x:hidden}
 .pdfmeta{display:flex;align-items:center;gap:9px;margin-bottom:9px;font-size:13px;color:var(--muted)}
 .resources .empty{grid-column:1/-1}
 @media(min-width:651px) and (max-width:850px){.navin{gap:14px}.navlinks{gap:10px;font-size:13px;white-space:nowrap}}
+
+/* Andhra Pradesh exam card accent */
+.examcard.ap{border-color:#5c4a85;background:linear-gradient(145deg,#1d1c32,#151d2d)}
+.examcard.ap:hover{border-color:#aa91ef;box-shadow:0 14px 36px #080c1670}
